@@ -1,0 +1,764 @@
+{
+ "maj": "2026-12-16T20:26:33.296Z",
+ "articles": [
+  {
+   "id": "a001",
+   "n": "Chemise sur cintre",
+   "c": "Hauts",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 1
+  },
+  {
+   "id": "a002",
+   "n": "Chemise pliée",
+   "c": "Hauts",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 2
+  },
+  {
+   "id": "a003",
+   "n": "Chemise / haut en soie",
+   "c": "Hauts",
+   "p": [
+    25,
+    10
+   ],
+   "f": false,
+   "o": 3
+  },
+  {
+   "id": "a004",
+   "n": "Chemisier / blouse",
+   "c": "Hauts",
+   "p": [
+    25,
+    10
+   ],
+   "f": false,
+   "o": 4
+  },
+  {
+   "id": "a005",
+   "n": "T-shirt",
+   "c": "Hauts",
+   "p": [
+    18,
+    10
+   ],
+   "f": false,
+   "o": 5
+  },
+  {
+   "id": "a006",
+   "n": "T-shirt délicat",
+   "c": "Hauts",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 6
+  },
+  {
+   "id": "a007",
+   "n": "Polo",
+   "c": "Hauts",
+   "p": [
+    18,
+    10
+   ],
+   "f": false,
+   "o": 7
+  },
+  {
+   "id": "a008",
+   "n": "Polo délicat",
+   "c": "Hauts",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 8
+  },
+  {
+   "id": "a009",
+   "n": "Débardeur",
+   "c": "Hauts",
+   "p": [
+    15,
+    10
+   ],
+   "f": false,
+   "o": 9
+  },
+  {
+   "id": "a010",
+   "n": "Pull",
+   "c": "Hauts",
+   "p": [
+    30,
+    10
+   ],
+   "f": false,
+   "o": 10
+  },
+  {
+   "id": "a011",
+   "n": "Pull épais",
+   "c": "Hauts",
+   "p": [
+    35,
+    10
+   ],
+   "f": false,
+   "o": 11
+  },
+  {
+   "id": "a012",
+   "n": "Cardigan en laine",
+   "c": "Hauts",
+   "p": [
+    40,
+    10
+   ],
+   "f": false,
+   "o": 12
+  },
+  {
+   "id": "a013",
+   "n": "Gilet",
+   "c": "Hauts",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 13
+  },
+  {
+   "id": "a014",
+   "n": "Pantalon simple",
+   "c": "Bas",
+   "p": [
+    25,
+    10
+   ],
+   "f": false,
+   "o": 14
+  },
+  {
+   "id": "a015",
+   "n": "Pantalon délicat",
+   "c": "Bas",
+   "p": [
+    30,
+    10
+   ],
+   "f": false,
+   "o": 15
+  },
+  {
+   "id": "a016",
+   "n": "Pantalon cuir / daim",
+   "c": "Bas",
+   "p": [
+    180,
+    10
+   ],
+   "f": false,
+   "o": 16
+  },
+  {
+   "id": "a017",
+   "n": "Jean",
+   "c": "Bas",
+   "p": [
+    25,
+    10
+   ],
+   "f": false,
+   "o": 17
+  },
+  {
+   "id": "a018",
+   "n": "Jupe courte",
+   "c": "Bas",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 18
+  },
+  {
+   "id": "a019",
+   "n": "Jupe longue",
+   "c": "Bas",
+   "p": [
+    25,
+    10
+   ],
+   "f": false,
+   "o": 19
+  },
+  {
+   "id": "a020",
+   "n": "Bermuda",
+   "c": "Bas",
+   "p": [
+    15,
+    10
+   ],
+   "f": false,
+   "o": 20
+  },
+  {
+   "id": "a021",
+   "n": "Pyjama",
+   "c": "Bas",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 21
+  },
+  {
+   "id": "a022",
+   "n": "Survêtement",
+   "c": "Bas",
+   "p": [
+    25,
+    10
+   ],
+   "f": false,
+   "o": 22
+  },
+  {
+   "id": "a023",
+   "n": "Costume 2 pièces",
+   "c": "Costumes & vestes",
+   "p": [
+    50,
+    10
+   ],
+   "f": false,
+   "o": 23
+  },
+  {
+   "id": "a024",
+   "n": "Costume 3 pièces",
+   "c": "Costumes & vestes",
+   "p": [
+    70,
+    10
+   ],
+   "f": false,
+   "o": 24
+  },
+  {
+   "id": "a025",
+   "n": "Veste / blazer",
+   "c": "Costumes & vestes",
+   "p": [
+    30,
+    10
+   ],
+   "f": false,
+   "o": 25
+  },
+  {
+   "id": "a026",
+   "n": "Veste / blazer fragile",
+   "c": "Costumes & vestes",
+   "p": [
+    45,
+    10
+   ],
+   "f": false,
+   "o": 26
+  },
+  {
+   "id": "a027",
+   "n": "Tailleur femme",
+   "c": "Costumes & vestes",
+   "p": [
+    50,
+    10
+   ],
+   "f": false,
+   "o": 27
+  },
+  {
+   "id": "a028",
+   "n": "Cravate",
+   "c": "Costumes & vestes",
+   "p": [
+    15,
+    10
+   ],
+   "f": false,
+   "o": 28
+  },
+  {
+   "id": "a029",
+   "n": "Cravate délicate",
+   "c": "Costumes & vestes",
+   "p": [
+    18,
+    10
+   ],
+   "f": false,
+   "o": 29
+  },
+  {
+   "id": "a030",
+   "n": "Robe courte",
+   "c": "Robes",
+   "p": [
+    35,
+    10
+   ],
+   "f": false,
+   "o": 30
+  },
+  {
+   "id": "a031",
+   "n": "Robe longue",
+   "c": "Robes",
+   "p": [
+    45,
+    10
+   ],
+   "f": false,
+   "o": 31
+  },
+  {
+   "id": "a032",
+   "n": "Robe de soirée délicate",
+   "c": "Robes",
+   "p": [
+    200,
+    10
+   ],
+   "f": true,
+   "o": 32
+  },
+  {
+   "id": "a033",
+   "n": "Robe cuir / daim",
+   "c": "Robes",
+   "p": [
+    250,
+    null
+   ],
+   "f": true,
+   "o": 33
+  },
+  {
+   "id": "a034",
+   "n": "Robe de mariage",
+   "c": "Robes",
+   "p": [
+    390,
+    10
+   ],
+   "f": false,
+   "o": 34
+  },
+  {
+   "id": "a035",
+   "n": "Combinaison",
+   "c": "Robes",
+   "p": [
+    50,
+    10
+   ],
+   "f": false,
+   "o": 35
+  },
+  {
+   "id": "a036",
+   "n": "Combinaison délicate",
+   "c": "Robes",
+   "p": [
+    70,
+    10
+   ],
+   "f": false,
+   "o": 36
+  },
+  {
+   "id": "a037",
+   "n": "Manteau / blouson mi-saison",
+   "c": "Manteaux",
+   "p": [
+    40,
+    10
+   ],
+   "f": false,
+   "o": 37
+  },
+  {
+   "id": "a038",
+   "n": "Manteau épais / hiver",
+   "c": "Manteaux",
+   "p": [
+    60,
+    10
+   ],
+   "f": false,
+   "o": 38
+  },
+  {
+   "id": "a039",
+   "n": "Manteau simple",
+   "c": "Manteaux",
+   "p": [
+    45,
+    10
+   ],
+   "f": false,
+   "o": 39
+  },
+  {
+   "id": "a040",
+   "n": "Parka",
+   "c": "Manteaux",
+   "p": [
+    50,
+    10
+   ],
+   "f": false,
+   "o": 40
+  },
+  {
+   "id": "a041",
+   "n": "Doudoune",
+   "c": "Manteaux",
+   "p": [
+    50,
+    null
+   ],
+   "f": false,
+   "o": 41
+  },
+  {
+   "id": "a042",
+   "n": "Doudoune délicate",
+   "c": "Manteaux",
+   "p": [
+    90,
+    null
+   ],
+   "f": false,
+   "o": 42
+  },
+  {
+   "id": "a043",
+   "n": "Veste cuir / daim",
+   "c": "Manteaux",
+   "p": [
+    250,
+    null
+   ],
+   "f": true,
+   "o": 43
+  },
+  {
+   "id": "a044",
+   "n": "Djellaba simple",
+   "c": "Traditionnel",
+   "p": [
+    35,
+    10
+   ],
+   "f": true,
+   "o": 44
+  },
+  {
+   "id": "a045",
+   "n": "Djellaba délicate",
+   "c": "Traditionnel",
+   "p": [
+    75,
+    10
+   ],
+   "f": false,
+   "o": 45
+  },
+  {
+   "id": "a046",
+   "n": "Caftan simple",
+   "c": "Traditionnel",
+   "p": [
+    40,
+    10
+   ],
+   "f": false,
+   "o": 46
+  },
+  {
+   "id": "a047",
+   "n": "Caftan brodé (à partir de)",
+   "c": "Traditionnel",
+   "p": [
+    250,
+    10
+   ],
+   "f": true,
+   "o": 47
+  },
+  {
+   "id": "a048",
+   "n": "Tenue traditionnelle 2 pièces",
+   "c": "Traditionnel",
+   "p": [
+    390,
+    10
+   ],
+   "f": true,
+   "o": 48
+  },
+  {
+   "id": "a049",
+   "n": "Jabadour",
+   "c": "Traditionnel",
+   "p": [
+    80,
+    10
+   ],
+   "f": false,
+   "o": 49
+  },
+  {
+   "id": "a050",
+   "n": "Selham",
+   "c": "Traditionnel",
+   "p": [
+    100,
+    10
+   ],
+   "f": false,
+   "o": 50
+  },
+  {
+   "id": "a051",
+   "n": "Drap simple",
+   "c": "Maison",
+   "p": [
+    25,
+    10
+   ],
+   "f": false,
+   "o": 51
+  },
+  {
+   "id": "a052",
+   "n": "Housse de couette",
+   "c": "Maison",
+   "p": [
+    35,
+    10
+   ],
+   "f": false,
+   "o": 52
+  },
+  {
+   "id": "a053",
+   "n": "Couette 1 place",
+   "c": "Maison",
+   "p": [
+    40,
+    null
+   ],
+   "f": false,
+   "o": 53
+  },
+  {
+   "id": "a054",
+   "n": "Couette 2 places",
+   "c": "Maison",
+   "p": [
+    50,
+    null
+   ],
+   "f": false,
+   "o": 54
+  },
+  {
+   "id": "a055",
+   "n": "Couverture laine",
+   "c": "Maison",
+   "p": [
+    45,
+    null
+   ],
+   "f": false,
+   "o": 55
+  },
+  {
+   "id": "a056",
+   "n": "Oreiller",
+   "c": "Maison",
+   "p": [
+    10,
+    2
+   ],
+   "f": false,
+   "o": 56
+  },
+  {
+   "id": "a057",
+   "n": "Serviette petite",
+   "c": "Maison",
+   "p": [
+    10,
+    2
+   ],
+   "f": false,
+   "o": 57
+  },
+  {
+   "id": "a058",
+   "n": "Serviette moyenne",
+   "c": "Maison",
+   "p": [
+    15,
+    10
+   ],
+   "f": false,
+   "o": 58
+  },
+  {
+   "id": "a059",
+   "n": "Serviette grande",
+   "c": "Maison",
+   "p": [
+    18,
+    10
+   ],
+   "f": false,
+   "o": 59
+  },
+  {
+   "id": "a060",
+   "n": "Peignoir",
+   "c": "Maison",
+   "p": [
+    20,
+    10
+   ],
+   "f": false,
+   "o": 60
+  },
+  {
+   "id": "a061",
+   "n": "Nappe standard",
+   "c": "Maison",
+   "p": [
+    18,
+    10
+   ],
+   "f": false,
+   "o": 61
+  },
+  {
+   "id": "a062",
+   "n": "Serviette de table",
+   "c": "Maison",
+   "p": [
+    5,
+    2
+   ],
+   "f": false,
+   "o": 62
+  },
+  {
+   "id": "a063",
+   "n": "Tapis de bain",
+   "c": "Maison",
+   "p": [
+    15,
+    null
+   ],
+   "f": false,
+   "o": 63
+  },
+  {
+   "id": "a064",
+   "n": "Tapis (au m²)",
+   "c": "Maison",
+   "p": [
+    40,
+    null
+   ],
+   "f": false,
+   "o": 64
+  },
+  {
+   "id": "a065",
+   "n": "Écharpe / foulard",
+   "c": "Accessoires",
+   "p": [
+    18,
+    10
+   ],
+   "f": false,
+   "o": 65
+  },
+  {
+   "id": "a066",
+   "n": "Foulard carré en soie",
+   "c": "Accessoires",
+   "p": [
+    30,
+    10
+   ],
+   "f": true,
+   "o": 66
+  },
+  {
+   "id": "a067",
+   "n": "Chaussures",
+   "c": "Accessoires",
+   "p": [
+    35,
+    null
+   ],
+   "f": false,
+   "o": 67
+  },
+  {
+   "id": "a068",
+   "n": "Chaussures cuir / daim",
+   "c": "Accessoires",
+   "p": [
+    50,
+    null
+   ],
+   "f": true,
+   "o": 68
+  },
+  {
+   "id": "a069",
+   "n": "Sac",
+   "c": "Accessoires",
+   "p": [
+    40,
+    null
+   ],
+   "f": false,
+   "o": 69
+  }
+ ]
+}

@@ -259,7 +259,9 @@ window.addEventListener('hashchange',showGerant);
 $('pack-wa').href=`https://wa.me/${WA}?text=`+encodeURIComponent('Bonjour Mazbana.com, je souhaite réserver un pack au kilo (8 kg lavage + séchage).\nPack : trié (90 DH) / non trié (70 DH)\nRepassage en option (10 DH la pièce) : oui / non — nombre de pièces : …\nMerci de me proposer un créneau.');
 
 (async()=>{
-  if(!window.claude?.use){showGerant();return}
+  if(!window.claude?.use){showGerant();
+    try{const r=await fetch('prix.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();const L=(j.articles||[]).map((v,i)=>({id:String(v.id||('x'+i)),n:String(v.n||''),c:String(v.c||'Divers'),p:[0,1].map(k=>typeof v.p?.[k]==='number'?v.p[k]:null),o:+v.o||i,f:v.f===true})).filter(x=>x.n);if(L.length){all=L.sort((a,b)=>a.o-b.o);refresh()}}}catch(e){}
+    return}
   const [d,u]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
   db=d; canEdit=(await u?.canEdit?.())??false;
   $('gbtn').hidden=!canEdit||!db;

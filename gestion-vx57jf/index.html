@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mazbana · Espace gérant</title>
+<link rel="icon" type="image/png" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<meta name="theme-color" content="#496E11">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#496E11;--gd:#3A5A0B;--lime:#84B325;--pale:#EEF4E2;--bg:#F7F9F2;--card:#fff;--ink:#1E2A0C;--soft:#5A6248;--line:#DCE3CF;--gold:#F2D16B;--red:#B3261E}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Poppins,system-ui,sans-serif}
+header{background:var(--g);color:#fff;padding:14px max(4vw,16px);display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:5}
+header img{height:38px}
+header h1{font-size:18px;margin:0;font-weight:700}
+header .sp{margin-left:auto;display:flex;gap:8px}
+main{max-width:1100px;margin:0 auto;padding:24px max(4vw,16px) 120px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;max-width:520px;margin:6vh auto 0;box-shadow:0 12px 40px rgba(30,42,12,.08)}
+.card h2{margin:0 0 6px;font-size:24px}
+.card p{color:var(--soft);margin:0 0 14px}
+label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:14px;margin-bottom:12px}
+input,select{min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;font:15px Poppins,sans-serif;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:none;border-color:var(--lime)}
+.pin{font-size:28px;letter-spacing:.4em;text-align:center}
+button{font:600 15px Poppins,sans-serif;cursor:pointer;border:0;border-radius:999px;min-height:46px;padding:0 20px;transition:transform .15s,background .2s}
+button:hover{transform:translateY(-1px)}
+.b1{background:var(--lime);color:#14200A}.b1:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.b2{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+header .b2{background:rgba(255,255,255,.14);color:#fff;border:0;min-height:40px}
+.w{width:100%}
+.msg{min-height:1.4em;font-size:14px;margin-top:8px}.msg.e{color:var(--red)}.msg.o{color:var(--g);font-weight:600}
+.small{font-size:13px;color:var(--soft)}
+a{color:var(--g)}
+details{margin-top:14px;font-size:14px;color:var(--soft)}
+details summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details ol{padding-left:20px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.bar input,.bar select{flex:1 1 200px}
+.st{font-size:14px;color:var(--soft);margin:0 0 12px}
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.3fr) 110px 110px 150px 96px;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px;transition:border-color .2s,background .2s}
+.row.ch{border-color:var(--gold);background:#FFFCEF}
+.row.new{border-color:var(--lime)}
+.row input,.row select{min-height:40px;font-size:14px;padding:6px 10px}
+.row .del{background:transparent;color:var(--red);border:1.5px solid #E9C5C2;min-height:40px;padding:0 10px;font-size:13px}
+.row .del.sure{background:var(--red);color:#fff;border-color:var(--red)}
+.hd{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.3fr) 110px 110px 150px 96px;gap:8px;padding:0 10px 4px;font-size:12px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.foot{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px max(4vw,16px);display:flex;gap:12px;align-items:center;justify-content:flex-end;z-index:5;box-shadow:0 -8px 24px rgba(0,0,0,.06)}
+.foot .msg{margin:0 auto 0 0}
+@media(max-width:760px){
+ .hd{display:none}
+ .row{grid-template-columns:1fr 1fr;padding:12px}
+ .row .n{grid-column:1/-1}.row .c{grid-column:1/-1}
+ .row .lab{display:block}
+ .row .del{grid-column:2}
+}
+.row .lab{display:none;font-size:11px;font-weight:700;color:var(--soft);text-transform:uppercase;margin-bottom:2px}
+.cell{display:flex;flex-direction:column}
+@media(max-width:760px){.row .lab{display:block}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><img src="../img/logo-blanc.png" alt="Mazbana.com"><h1>Espace gérant</h1><div class="sp"><button class="b2" id="lock" hidden>Verrouiller</button></div></header>
+<main>
+
+<!-- Configuration (première fois sur cet appareil) -->
+<section class="card" id="v-setup" hidden>
+  <h2>Activer cet appareil</h2>
+  <p>À faire une seule fois par téléphone ou ordinateur. Votre clé GitHub sera chiffrée avec votre code et gardée uniquement sur cet appareil.</p>
+  <label>Clé GitHub<input id="s-tok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
+  <label>Choisissez votre code (4 à 8 chiffres)<input id="s-pin" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password"></label>
+  <label>Confirmez le code<input id="s-pin2" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password"></label>
+  <button class="b1 w" id="s-go">Activer</button>
+  <div class="msg" id="s-msg" role="alert"></div>
+  <details><summary>Comment obtenir la clé GitHub ?</summary><ol>
+    <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
+    <li>Nom : « Mazbana gérant ». Expiration : 1 an.</li>
+    <li>Repository access : <b>Only select repositories</b> → <b>mazbana.github.io</b>.</li>
+    <li>Permissions → Repository permissions → <b>Contents</b> : <b>Read and write</b>.</li>
+    <li><b>Generate token</b>, puis copiez la clé et collez-la ici.</li>
+  </ol></details>
+</section>
+
+<!-- Déverrouillage -->
+<section class="card" id="v-lock" hidden>
+  <h2>Code d'accès</h2>
+  <p>Entrez votre code pour gérer les prix.</p>
+  <label>Code<input id="l-pin" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="current-password" autofocus></label>
+  <button class="b1 w" id="l-go">Entrer</button>
+  <div class="msg" id="l-msg" role="alert"></div>
+  <details><summary>Code oublié ou nouvel appareil ?</summary><p class="small">Réinitialisez cet appareil, puis réactivez-le avec votre clé GitHub et un nouveau code.</p><button class="b2" id="l-reset">Réinitialiser cet appareil</button></details>
+</section>
+
+<!-- Éditeur -->
+<section id="v-edit" hidden>
+  <div class="bar">
+    <input id="e-q" type="search" placeholder="Rechercher un article…" aria-label="Rechercher">
+    <select id="e-c" aria-label="Filtrer par catégorie"></select>
+    <button class="b2" id="e-add">+ Ajouter un article</button>
+  </div>
+  <p class="st" id="e-st"></p>
+  <div class="hd"><span>Article</span><span>Catégorie</span><span>Nettoyage + repassage</span><span>Repassage seul</span><span>Type de prix</span><span></span></div>
+  <div class="rows" id="e-rows"></div>
+</section>
+
+</main>
+<div class="foot" id="foot" hidden><div class="msg" id="f-msg" role="status"></div><button class="b2" id="f-undo" disabled>Annuler</button><button class="b1" id="f-pub" disabled>Publier sur le site</button></div>
+
+<script>
+const OWNER='Mazbana', REPO='mazbana.github.io', FILE='prix.json', KEY='mzb-gerant-v1';
+const API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/${FILE}`;
+const CATS=[['Hauts','Quotidien · Hauts'],['Bas','Quotidien · Bas'],['Costumes & vestes','Costumes & vestes'],['Robes','Robes & soirée'],['Manteaux','Manteaux & doudounes'],['Traditionnel','Tenues traditionnelles'],['Maison','Linge de maison'],['Accessoires','Accessoires & cuir']];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const show=v=>{['v-setup','v-lock','v-edit'].forEach(x=>$(x).hidden=x!==v);$('foot').hidden=v!=='v-edit';$('lock').hidden=v!=='v-edit'};
+const te=new TextEncoder(),td=new TextDecoder();
+const b64=u=>btoa(String.fromCharCode(...u)),ub64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function kdf(pin,salt){const k=await crypto.subtle.importKey('raw',te.encode(pin),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:250000},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function seal(tok,pin){const s=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await kdf(pin,s),te.encode(tok)));return{s:b64(s),iv:b64(iv),ct:b64(ct)}}
+async function open_(box,pin){const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:ub64(box.iv)},await kdf(pin,ub64(box.s)),ub64(box.ct));return td.decode(pt)}
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}},set(v){localStorage.setItem(KEY,JSON.stringify(v))},del(){localStorage.removeItem(KEY)}};
+const utf8b64=s=>{const u=te.encode(s);let b='';for(let i=0;i<u.length;i+=8192)b+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(b)};
+const b64utf8=s=>td.decode(ub64(s.replace(/\s/g,'')));
+
+let TOKEN=null, data=null, orig='', sha=null, fc='', fq='', armed=null;
+const gh=(url,opt={})=>fetch(url,{...opt,headers:{'Accept':'application/vnd.github+json','Authorization':'Bearer '+TOKEN,'X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});
+
+async function load(){
+  $('e-st').textContent='Chargement des prix…';
+  const r=await gh(API+'?ref=main&t='+Date.now(),{cache:'no-store'});
+  if(r.status===401||r.status===403)throw new Error('cle');
+  if(!r.ok)throw new Error('lecture '+r.status);
+  const j=await r.json();sha=j.sha;data=JSON.parse(b64utf8(j.content));
+  data.articles=(data.articles||[]).map(a=>({id:a.id,n:a.n,c:a.c,p:[a.p?.[0]??null,a.p?.[1]??null],f:!!a.f,o:a.o}));
+  orig=JSON.stringify(data.articles);draw();status();
+}
+function catSel(v,cls){const known=CATS.some(c=>c[0]===v);return `<select class="${cls}" data-f="c" aria-label="Catégorie">${(known?CATS:[...CATS,[v,v]]).map(([k,l])=>`<option value="${esc(k)}"${k===v?' selected':''}>${esc(l)}</option>`).join('')}</select>`}
+function draw(){
+  $('e-c').innerHTML='<option value="">Toutes les catégories</option>'+CATS.map(([k,l])=>`<option value="${esc(k)}"${k===fc?' selected':''}>${esc(l)}</option>`).join('');
+  const base=JSON.parse(orig).reduce((m,a)=>(m[a.id]=JSON.stringify(a),m),{});
+  const rows=data.articles.filter(a=>(!fc||a.c===fc)&&(!fq||a.n.toLowerCase().includes(fq)));
+  $('e-rows').innerHTML=rows.map(a=>`<div class="row${!base[a.id]?' new':(base[a.id]!==JSON.stringify(a)?' ch':'')}" data-id="${esc(a.id)}">
+    <input class="n" data-f="n" value="${esc(a.n)}" aria-label="Nom de l'article">
+    ${catSel(a.c,'c')}
+    <div class="cell"><span class="lab">Nettoyage + repassage</span><input data-f="p0" inputmode="decimal" value="${a.p[0]??''}" placeholder="—" aria-label="Prix nettoyage + repassage"></div>
+    <div class="cell"><span class="lab">Repassage seul</span><input data-f="p1" inputmode="decimal" value="${a.p[1]??''}" placeholder="—" aria-label="Prix repassage seul"></div>
+    <div class="cell"><span class="lab">Type de prix</span><select data-f="f" aria-label="Type de prix"><option value=""${a.f?'':' selected'}>Prix fixe</option><option value="1"${a.f?' selected':''}>À partir de</option></select></div>
+    <button class="del${armed===a.id?' sure':''}" data-del="${esc(a.id)}">${armed===a.id?'Confirmer ?':'Supprimer'}</button></div>`).join('')||'<p class="small">Aucun article pour ce filtre.</p>';
+}
+function dirty(){return JSON.stringify(data.articles)!==orig}
+function status(t,cls){const n=data.articles.length;$('e-st').textContent=`${n} articles · case vide = prestation non proposée · les changements sont publiés quand vous appuyez sur « Publier sur le site ».`;
+  const d=dirty();$('f-pub').disabled=!d;$('f-undo').disabled=!d;const m=$('f-msg');m.className='msg'+(cls?' '+cls:'');m.textContent=t||(d?'Modifications non publiées.':'Tout est publié.')}
+const num=v=>{v=String(v).trim().replace(',','.');if(v==='')return null;const n=Number(v);return isFinite(n)&&n>=0?Math.round(n*100)/100:undefined};
+$('e-rows').addEventListener('input',e=>{const row=e.target.closest('.row');if(!row)return;const a=data.articles.find(x=>x.id===row.dataset.id);const f=e.target.dataset.f;
+  if(f==='n')a.n=e.target.value;else if(f==='p0'||f==='p1'){const v=num(e.target.value);e.target.style.borderColor=v===undefined?'var(--red)':'';if(v!==undefined)a.p[+f[1]]=v}
+  const base=JSON.parse(orig).find(x=>x.id===a.id);row.classList.toggle('ch',!!base&&JSON.stringify(base)!==JSON.stringify(a));status()});
+$('e-rows').addEventListener('change',e=>{const row=e.target.closest('.row');if(!row)return;const a=data.articles.find(x=>x.id===row.dataset.id);const f=e.target.dataset.f;
+  if(f==='c')a.c=e.target.value;if(f==='f')a.f=e.target.value==='1';const base=JSON.parse(orig).find(x=>x.id===a.id);row.classList.toggle('ch',!!base&&JSON.stringify(base)!==JSON.stringify(a));status()});
+$('e-rows').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;const id=b.dataset.del;
+  if(armed!==id){armed=id;draw();setTimeout(()=>{if(armed===id){armed=null;draw()}},4000);return}
+  armed=null;data.articles=data.articles.filter(x=>x.id!==id);draw();status('Article retiré : pensez à publier.')});
+$('e-q').oninput=e=>{fq=e.target.value.trim().toLowerCase();draw()};
+$('e-c').onchange=e=>{fc=e.target.value;draw()};
+$('e-add').onclick=()=>{const c=fc||'Hauts';const o=Math.max(0,...data.articles.map(a=>+a.o||0))+1;const a={id:'n'+Date.now().toString(36),n:'',c,p:[null,null],f:false,o};
+  const last=data.articles.map(x=>x.c).lastIndexOf(c);data.articles.splice(last<0?data.articles.length:last+1,0,a);fq='';$('e-q').value='';draw();status();
+  const inp=document.querySelector(`.row[data-id="${a.id}"] input`);inp&&(inp.scrollIntoView({block:'center',behavior:'smooth'}),inp.focus())};
+$('f-undo').onclick=()=>{data.articles=JSON.parse(orig);draw();status('Modifications annulées.')};
+$('f-pub').onclick=async()=>{
+  const bad=data.articles.find(a=>!a.n.trim());if(bad){status('Un article n\'a pas de nom.','e');return}
+  const none=data.articles.find(a=>a.p[0]==null&&a.p[1]==null);if(none){status(`« ${none.n} » n'a aucun prix.`,'e');return}
+  $('f-pub').disabled=true;status('Publication en cours…');
+  try{
+    const r0=await gh(API+'?ref=main&t='+Date.now(),{cache:'no-store'});if(r0.ok)sha=(await r0.json()).sha;
+    const out={maj:new Date().toISOString(),articles:data.articles.map((a,i)=>({id:a.id,n:a.n.trim(),c:a.c,p:a.p,f:a.f,o:i+1}))};
+    const r=await gh(API,{method:'PUT',body:JSON.stringify({message:'Mise à jour des prix ('+new Date().toLocaleString('fr-FR')+')',content:utf8b64(JSON.stringify(out,null,1)),sha,branch:'main'})});
+    if(!r.ok)throw new Error(r.status);
+    sha=(await r.json()).content.sha;data.articles=out.articles;orig=JSON.stringify(data.articles);draw();status('Publié ✓ Les nouveaux prix seront visibles sur le site d\'ici 1 à 2 minutes.','o');
+  }catch(e){status(String(e.message)==='401'||String(e.message)==='403'?'Clé GitHub refusée ou expirée : réinitialisez l\'appareil avec une nouvelle clé.':'Échec de la publication ('+e.message+'). Vérifiez la connexion et réessayez.','e');$('f-pub').disabled=false}
+};
+addEventListener('beforeunload',e=>{if(data&&dirty()){e.preventDefault();e.returnValue=''}});
+
+// --- Activation
+$('s-go').onclick=async()=>{const t=$('s-tok').value.trim(),p=$('s-pin').value.trim(),p2=$('s-pin2').value.trim(),m=$('s-msg');m.className='msg e';
+  if(t.length<20){m.textContent='Collez votre clé GitHub complète.';return}
+  if(!/^\d{4,8}$/.test(p)){m.textContent='Le code doit contenir 4 à 8 chiffres.';return}
+  if(p!==p2){m.textContent='Les deux codes ne sont pas identiques.';return}
+  m.className='msg';m.textContent='Vérification de la clé…';TOKEN=t;
+  try{const r=await gh(API+'?ref=main');if(r.status===401){m.className='msg e';m.textContent='Clé refusée par GitHub. Vérifiez-la.';TOKEN=null;return}
+    if(!r.ok){m.className='msg e';m.textContent='La clé ne donne pas accès au fichier des prix (erreur '+r.status+'). Vérifiez le dépôt choisi.';TOKEN=null;return}
+    store.set(await seal(t,p));$('s-tok').value=$('s-pin').value=$('s-pin2').value='';await enter();
+  }catch(e){m.className='msg e';m.textContent='Connexion impossible : '+e.message;TOKEN=null}};
+// --- Déverrouillage
+let fails=+sessionStorage.getItem('mzb-f')||0,waitUntil=0;
+$('l-go').onclick=async()=>{const m=$('l-msg'),p=$('l-pin').value.trim();m.className='msg e';
+  if(Date.now()<waitUntil){m.textContent='Trop d\'essais. Réessayez dans quelques secondes.';return}
+  try{TOKEN=await open_(store.get(),p);fails=0;sessionStorage.removeItem('mzb-f');$('l-pin').value='';await enter()}
+  catch(e){if(TOKEN){m.textContent='Impossible de charger les prix : '+e.message;return}fails++;sessionStorage.setItem('mzb-f',fails);if(fails>=5)waitUntil=Date.now()+30000*(fails-4);m.textContent='Code incorrect.';$('l-pin').select()}};
+$('l-pin').addEventListener('keydown',e=>{if(e.key==='Enter')$('l-go').click()});
+$('l-reset').onclick=()=>{if(confirm('Effacer la clé enregistrée sur cet appareil ?')){store.del();show('v-setup')}};
+$('lock').onclick=()=>{if(data&&dirty()&&!confirm('Des modifications ne sont pas publiées. Verrouiller quand même ?'))return;TOKEN=null;data=null;show('v-lock');$('l-pin').focus()};
+async function enter(){show('v-edit');try{await load()}catch(e){if(e.message==='cle'){$('e-st').textContent='Clé GitHub refusée ou expirée. Réinitialisez l\'appareil avec une nouvelle clé.'}else $('e-st').textContent='Impossible de charger les prix ('+e.message+').'}}
+show(store.get()?'v-lock':'v-setup');
+</script>
+</body>
+</html>
