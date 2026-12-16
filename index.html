@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#496E11">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Mazbana">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Pressing et blanchisserie à Casablanca : prix en ligne, collecte et livraison gratuites, commande sur WhatsApp.">
+<title>Mazbana.com pressing</title>
+<meta name="claude:search" content="Site vitrine interactif d'un pressing et blanchisserie à Casablanca, aux couleurs vertes de la marque. On y choisit ses articles et le prix (identique en magasin et à domicile) se calcule en direct, puis la commande part en message WhatsApp. On y trouve aussi les étapes de la collecte, des photos de l'atelier, l'offre pour les professionnels, les horaires, le plan d'accès et une FAQ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#496E11;--gd:#3A5A0B;--lime:#84B325;--pale:light-dark(#EEF4E2,#1E2A10);--bg:light-dark(#FBFBF7,#10170A);--card:light-dark(#fff,#18220E);--ink:light-dark(#1E2A0C,#EEF3E4);--soft:light-dark(#4A5238,#B9C4A6);--line:light-dark(#DCE3CF,#2C3A1C);--gold:#F2D16B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+img{max-width:100%;display:block}
+a{color:inherit}
+.ar{font-family:Cairo,Poppins,sans-serif;direction:rtl;font-weight:700}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.wa{background:var(--lime);color:#14200A}
+.btn.wa:hover{background:#97c933}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.lead{color:var(--soft);font-size:17px;max-width:62ch;margin:10px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--g);color:#fff;padding-inline:max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:18px;min-height:64px}
+nav img{height:40px;width:auto}
+nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:10px}
+nav .links a:hover{background:rgba(255,255,255,.12)}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:820px){nav .links{display:none}nav .btn{margin-left:auto}}
+</style>
+<style>
+.ribbon{background:var(--gold);color:#1E2A0C;text-align:center;font-weight:700;font-size:15px;padding:8px 16px;line-height:1.35}
+.ribbon b{font-weight:800;letter-spacing:.03em}
+@media(max-width:640px){.ribbon .rz{display:none}}
+.free{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#1E2A0C;font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:7px 16px;margin-bottom:16px}
+.free svg{width:20px;height:20px;stroke:#1E2A0C;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hero .stamp{position:absolute;right:16px;top:16px;width:132px;height:132px;border-radius:50%;background:var(--gold);color:#1E2A0C;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1.05;font-size:19px;transform:rotate(8deg);box-shadow:0 10px 24px rgba(0,0,0,.25);text-transform:uppercase}
+.hero .stamp small{display:block;font-size:12px;font-weight:700;letter-spacing:.05em}
+.hero .chips span.g{background:var(--gold);color:#1E2A0C;font-weight:700}
+.fbanner{display:flex;align-items:center;gap:16px;background:var(--gold);color:#1E2A0C;border-radius:20px;padding:16px 20px;margin-top:22px}
+.fbanner svg{width:44px;height:44px;flex:none;stroke:#1E2A0C;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fbanner b{display:block;font-size:20px;font-weight:800}
+.fbanner span{font-size:15px}
+</style>
+<div class="ribbon">🚚 <b>COLLECTE ET LIVRAISON GRATUITES</b><span class="rz"> à domicile · Casablanca · Bouskoura · Dar Bouazza</span></div>
+<nav><div class="in">
+  <a href="#accueil" aria-label="Accueil Mazbana.com"><img src="img/logo-blanc.png" alt="Mazbana.com"></a>
+  <div class="links"><a href="#tarifs">Tarifs &amp; commande</a><a href="#domicile">À domicile</a><a href="#videos">Vidéos</a><a href="#atelier">L'atelier</a><a href="#pros">Professionnels</a><a href="#infos">Nous trouver</a></div>
+  <a class="btn ghost" id="gbtn" href="#gerant" hidden>Espace gérant</a>
+  <button class="btn wa" type="button" data-cmd>Passer commande</button>
+</div></nav>
+
+<style>
+.hero{background:var(--g);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(36px,5.4vw,60px);font-weight:800;letter-spacing:-.5px}
+.hero .ar{font-size:clamp(20px,2.4vw,26px);color:var(--gold);margin-top:14px}
+.hero p{font-size:17px;color:#E4EED2;max-width:52ch;margin:16px 0 0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 clamp(28px,4vw,56px)}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hero .chips span{background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;font-size:14px}
+.hero figure{margin:0;align-self:stretch;position:relative;border-radius:24px 24px 0 0;overflow:hidden;min-height:360px;background:#3A5A0B}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero figcaption{position:absolute;left:16px;bottom:16px;background:rgba(20,32,10,.82);border-radius:14px;padding:10px 14px;font-size:14px}
+.hero figcaption b{display:block;font-size:16px}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr}.hero figure{min-height:300px;aspect-ratio:4/3.4}}
+</style>
+<header class="band hero" id="accueil"><div class="in">
+  <div>
+    <span class="free"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Livraison gratuite</span>
+    <h1>Le soin du linge, sans le déplacement</h1>
+    <div class="ar">كنجيو عندك، كنصبنو وكنصلحو، وكنرجعو ليك الحوايج حتى لباب الدار</div>
+    <p>Pressing et blanchisserie à Almaz, Casablanca. Déposez votre linge au magasin, ou laissez-nous venir le chercher chez vous : nettoyé, repassé, emballé et rapporté à votre porte. <b>La collecte et la livraison sont gratuites.</b></p>
+    <div class="chips"><span>Nettoyage à sec</span><span>Lavage &amp; repassage</span><span>Tenues traditionnelles</span><span>Linge de maison</span><span class="g">Collecte &amp; livraison gratuites</span></div>
+    <div class="cta"><button class="btn wa" type="button" data-cmd>Passer commande</button><a class="btn ghost" href="#tarifs">Calculer mon prix</a></div>
+  </div>
+  <figure><img src="img/facade.jpg" alt="Façade du pressing Mazbana.com à Almaz, Casablanca"><div class="stamp" aria-hidden="true"><div><small>Livraison</small>100 %<br>gratuite</div></div><figcaption><b>Ouvert du lundi au samedi</b>Lun–Ven 9h–18h30 · Sam 9h–16h30</figcaption></figure>
+</div></header>
+
+<style>
+#gerant{background:var(--pale);display:none}
+#gerant.on{display:block}
+#gerant .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between}
+#gerant .st{font-size:15px;color:var(--soft);margin-top:6px}
+.gbox{background:var(--card);border-radius:20px;padding:20px;margin-top:20px}
+.gbox h3{font-size:20px;margin-bottom:6px}
+.gbox .hint{font-size:14px;color:var(--soft);margin:0 0 12px}
+.gf{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.gf label{display:flex;flex-direction:column;font-size:13px;color:var(--soft);gap:4px}
+.gin{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:16px Poppins,sans-serif;background:var(--bg);color:var(--ink);width:100%}
+.gin.n{width:92px}
+.gtab{overflow-x:auto;margin-top:10px}
+.gtab table{border-collapse:collapse;width:100%;min-width:860px}
+.gtab th{font-size:13px;text-align:left;color:var(--soft);font-weight:600;padding:8px 6px;border-bottom:2px solid var(--line)}
+.gtab td{padding:6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.gtab td.ok{font-size:13px;color:var(--g);width:90px;font-weight:600}
+.gtab .del{min-height:40px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:10px;padding:0 12px;font:500 14px Poppins,sans-serif;cursor:pointer}
+.gtab .del.warn{background:#B3261E;color:#fff;border-color:#B3261E}
+.gbtn{min-height:44px;border:0;border-radius:999px;padding:0 20px;background:var(--g);color:#fff;font:600 15px Poppins,sans-serif;cursor:pointer}
+.gtab td:first-child{min-width:240px}.gtab select[data-f=f]{min-width:150px}.ptab{min-width:640px!important}.ptab td:first-child{min-width:0!important;font:600 15px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;white-space:nowrap}.ptab tr.off td{opacity:.55}
+.row3 label{display:flex;flex-direction:column;font-size:13px;color:var(--soft);gap:4px}
+nav .btn{white-space:nowrap}
+.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tg .row3{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+@media(max-width:700px){.tg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="gerant" aria-label="Espace gérant"><div class="in">
+  <div class="bar"><div><h2>Espace gérant</h2><div class="st" id="gst">Connexion à la base de tarifs…</div></div>
+  <a class="btn" style="background:var(--g);color:#fff" href="#accueil">Voir le site</a></div>
+  <div id="gno" class="gbox" hidden><h3>Accès réservé</h3><p class="hint">Cette page est réservée au gérant de Mazbana.com. Ouvrez le site avec le compte du gérant pour modifier les tarifs.</p></div>
+  <div id="gbody" hidden>
+  <div class="gbox"><h3>Ajouter un article</h3><p class="hint">Laissez un prix vide si la prestation n'est pas proposée (par exemple « repassage seul » pour une couette).</p>
+    <form class="gf" id="gadd">
+      <label style="flex:2 1 220px">Article<input class="gin" id="a-n" required></label>
+      <label style="flex:1 1 160px">Catégorie<select class="gin" id="a-c"></select></label>
+      <label>Nettoyage + repassage<input class="gin n" id="a-0" inputmode="decimal"></label>
+      <label>Repassage seul<input class="gin n" id="a-1" inputmode="decimal"></label>
+      <label>Type de prix<select class="gin" id="a-f"><option value="">Prix fixe</option><option value="1">À partir de</option></select></label>
+      <button class="gbtn" type="submit">Ajouter</button>
+    </form><div class="st" id="a-msg"></div></div>
+  <div class="gbox"><h3>Grille des tarifs</h3><p class="hint">Modifiez un prix puis quittez la case : il est enregistré aussitôt et visible par tous les visiteurs. Prix en DH, identiques en magasin et à domicile. Case vide = prestation non proposée. « À partir de » affiche le prix comme un minimum pour le client.</p>
+    <div class="gf"><label style="flex:1 1 200px">Catégorie<select class="gin" id="g-c"></select></label><label style="flex:2 1 240px">Rechercher<input class="gin" id="g-q" type="search"></label></div>
+    <div class="gtab"><table><thead><tr><th>Article</th><th>Catégorie</th><th>Nettoyage + repassage</th><th>Repassage seul</th><th>Type de prix</th><th></th><th></th></tr></thead><tbody id="g-rows"></tbody></table></div></div>
+  <div class="gbox" id="gpromo"><h3>Codes promo · confidentiel</h3><p class="hint">Visible uniquement par vous (et les éditeurs de la page). Le site public ne connaît que l'empreinte chiffrée des codes. Donnez un code à chaque client fidèle, notez son nom, et désactivez-le quand il ne doit plus servir.</p>
+    <form class="gf" id="padd">
+      <label>Remise<select class="gin" id="p-p"><option>5</option><option selected>10</option><option>15</option><option>20</option><option>25</option></select></label>
+      <label>Nombre de codes<input class="gin n" id="p-q" type="number" min="1" max="20" value="1"></label>
+      <label style="flex:2 1 220px">Client / note (facultatif)<input class="gin" id="p-n" placeholder="Ex. Mme Bennani"></label>
+      <button class="gbtn" type="submit">Créer</button>
+    </form><div class="st" id="p-msg"></div>
+    <div class="gf"><label style="flex:1 1 160px">Remise<select class="gin" id="p-fp"><option value="">Toutes</option><option>5</option><option>10</option><option>15</option><option>20</option><option>25</option></select></label><label style="flex:1 1 160px">Statut<select class="gin" id="p-fa"><option value="">Tous</option><option value="1">Actifs</option><option value="0">Désactivés</option></select></label></div>
+    <div class="gtab"><table class="ptab"><thead><tr><th>Code</th><th>Remise</th><th>Client / note</th><th>Statut</th><th></th></tr></thead><tbody id="p-rows"><tr><td colspan="5">Chargement…</td></tr></tbody></table></div></div>
+  </div>
+</div></section>
+
+<style>
+#tarifs .head{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between}
+.seg{display:inline-flex;background:var(--pale);border-radius:999px;padding:4px;gap:4px}
+.seg button{min-height:44px;border:0;border-radius:999px;padding:0 18px;font:600 15px Poppins,sans-serif;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--g);color:#fff}
+.shop{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:26px;align-items:start}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.cats button{flex:none;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:0 16px;font:500 15px Poppins,sans-serif;cursor:pointer}
+.cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{width:100%;min-height:48px;margin:12px 0;border:1px solid var(--line);border-radius:14px;padding:0 16px;font:16px Poppins,sans-serif;background:var(--card);color:var(--ink)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+@media(min-width:901px){.list{max-height:640px;overflow-y:auto}}
+.it{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 16px;border-top:1px solid var(--line)}
+.it .ic{width:52px;height:52px;border-radius:14px;background:var(--pale);display:grid;place-items:center}
+.it .ic svg{width:40px;height:40px;fill:none;stroke:var(--g);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.it .ic svg .f{fill:var(--card)}
+:root[data-theme=dark] .it .ic svg{stroke:var(--lime)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .it .ic svg{stroke:var(--lime)}}
+.it.kn,.it:not(:has(.ic)){grid-template-columns:minmax(0,1fr) auto auto}
+.it:first-child{border-top:0}
+.it .nm{font-weight:500}
+.it .pr{font-size:14px;color:var(--soft)}
+.it select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:15px Poppins,sans-serif;padding:0 8px}
+.it.kn{display:block;background:var(--pale);font-size:14.5px;line-height:1.5}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:40px;height:40px;border-radius:50%;border:0;background:var(--pale);color:var(--ink);font:700 20px Poppins,sans-serif;cursor:pointer}
+.qty button.add{background:var(--g);color:#fff}
+.qty output{width:22px;text-align:center;font-weight:700}
+@media(max-width:560px){.it{grid-template-columns:44px minmax(0,1fr) auto}.it .ic{width:44px;height:44px;border-radius:12px}.it .ic svg{width:34px;height:34px}.it .opt{grid-column:2/-1;order:3}.it select.opt{width:100%;max-width:100%;font-size:14px;padding:0 4px}}
+.cart{position:sticky;top:84px;background:var(--g);color:#fff;border-radius:22px;padding:22px}
+.cart h3{font-size:22px}
+.cart ul{list-style:none;margin:14px 0;padding:0;max-height:300px;overflow:auto}
+.cart li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:15px}
+.cart .empty{color:#D4EBA8;font-size:15px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px}
+.tot b{font-size:40px;font-weight:800;line-height:1}
+.cart .note{font-size:13px;color:#D4EBA8;margin:8px 0 14px}
+.cart label{display:block;font-size:14px;margin-top:10px}
+.cart input,.cart textarea{width:100%;margin-top:4px;min-height:44px;border:0;border-radius:12px;padding:10px 12px;font:16px Poppins,sans-serif;background:#fff;color:#1E2A0C}
+.cart textarea{min-height:64px;resize:vertical}
+.cart .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.cart .row .btn{flex:1 1 100%}
+.btn.light{background:rgba(255,255,255,.14);color:#fff}
+.autres{display:flex;justify-content:space-between;align-items:center;gap:10px;background:rgba(255,255,255,.1);border-radius:14px;padding:10px 12px;margin:4px 0 10px}
+.autres span{font-weight:600;font-size:15px}.autres small{display:block;font-weight:400;font-size:12.5px;color:#D4EBA8}
+.autres .qty button{background:rgba(255,255,255,.18);color:#fff}.autres .qty button.add{background:var(--lime);color:#14200A}
+.cart .msg{font-size:13px;color:#D4EBA8;min-height:18px;margin-top:8px}
+@media(max-width:900px){.shop{grid-template-columns:1fr}.cart{position:static}}
+</style>
+<section class="band" id="tarifs"><div class="in">
+  <div class="head">
+    <div><h2>Vos tarifs, calculés en direct</h2>
+    <p class="lead">Choisissez vos articles : le total s'affiche tout de suite, puis envoyez la commande sur WhatsApp en un clic.</p></div>
+  </div>
+  <div class="shop">
+    <div>
+      <div class="cats" id="cats" hidden></div>
+      <input class="search" id="q" type="search" placeholder="Rechercher un article : chemise, caftan, couette…" aria-label="Rechercher un article">
+      <div class="list" id="list"></div>
+    </div>
+    <aside class="cart" aria-live="polite">
+      <h3>Ma commande</h3>
+      <div class="note">Prix unique, en magasin comme à domicile. Collecte et livraison gratuites.</div>
+      <ul id="cart"></ul>
+      <div class="autres"><span>Pièces non identifiées<small>Prix calculé au magasin</small></span><div class="qty"><button type="button" id="au-m" aria-label="Retirer une pièce non identifiée">−</button><output id="au-n">0</output><button type="button" class="add" id="au-p" aria-label="Ajouter une pièce non identifiée">+</button></div></div>
+      <div class="tot"><span>Total estimé</span><b id="total">0 DH</b></div>
+      <div class="note">Montant estimatif. Dès la réception de votre linge en magasin, nous vous renvoyons un ticket sur WhatsApp avec le prix définitif et l'estimation de livraison.</div>
+      <div class="row"><button class="btn wa" id="send" type="button" data-cmd>Commander ces articles</button><button class="btn light" id="copy" type="button">Copier le message</button></div>
+      <div class="msg" id="msg"></div>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+#domicile{background:var(--pale)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px;counter-reset:s}
+.step{background:var(--card);border-radius:20px;padding:22px;position:relative}
+.step svg{width:44px;height:44px;stroke:var(--g);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.step .n{position:absolute;top:18px;right:18px;width:34px;height:34px;border-radius:50%;background:var(--g);color:#fff;font-weight:800;display:grid;place-items:center}
+.step h3{font-size:19px;margin-top:14px}
+.step p{margin:8px 0 0;color:var(--soft);font-size:15px}
+.step .ar{color:var(--g);font-size:16px;margin-top:6px}
+.slots{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+.slots div{background:var(--card);border-radius:14px;padding:12px 18px;border:1px solid var(--line)}
+.slots b{display:block;color:var(--g)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="domicile"><div class="in">
+  <h2>Collecte et livraison gratuites, directement chez vous</h2>
+  <p class="lead">Zéro frais de déplacement : nous venons chercher votre linge et le rapportons gratuitement à Casablanca, Bouskoura et Dar Bouazza. Vous payez seulement le nettoyage, au même prix qu'au magasin.</p>
+  <div class="fbanner"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><div><b>0 DH de livraison</b><span>La collecte et le retour chez vous sont offerts.</span></div></div>
+  <div class="steps">
+    <div class="step"><span class="n">1</span><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 10h6M9 13.5h4"/></svg><h3>Écrivez-nous</h3><p>Sur WhatsApp au 06 78 73 08 10, avec votre adresse et votre localisation.</p><div class="ar">صيفط لينا ميساج فالواتساب</div></div>
+    <div class="step"><span class="n">2</span><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><h3>On collecte chez vous</h3><p>Au créneau convenu ; les pièces sont comptées devant vous.</p><div class="ar">كنجيو ناخدو الحوايج</div></div>
+    <div class="step"><span class="n">3</span><svg viewBox="0 0 24 24"><path d="M12 6a2 2 0 1 1 2 2c-1 0-2 .6-2 1.6V10"/><path d="M12 10 3 16.5c-.8.6-.4 1.5.5 1.5h17c.9 0 1.3-.9.5-1.5Z"/></svg><h3>Nettoyé &amp; repassé</h3><p>Détachage, lavage ou nettoyage à sec, repassage et emballage sous housse.</p><div class="ar">كنصبنو وكنصلحو</div></div>
+    <div class="step"><span class="n">4</span><svg viewBox="0 0 24 24"><path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><h3>Livré à votre porte</h3><p>On vous prévient dès que c'est prêt, puis on livre au créneau choisi.</p><div class="ar">كنوصلوه لباب الدار</div></div>
+  </div>
+  <div class="slots"><span>Créneaux de passage :</span><div><b>Matin</b>9h – 12h</div><div><b>Après-midi</b>14h – 16h</div><div><b>Fin de journée</b>16h – 18h30 (sauf samedi)</div></div>
+  <div class="slots"><span>Jours de tournée :</span><div><b>Casablanca, tous les quartiers</b>Lundi · Mercredi · Vendredi</div><div><b>Bouskoura</b>Lundi · Jeudi</div><div><b>Dar Bouazza</b>Mardi · Samedi</div></div>
+</div></section>
+<style>
+#videos .vg{display:grid;grid-template-columns:repeat(2,minmax(0,340px));gap:clamp(18px,3vw,40px);justify-content:center;margin-top:26px}
+#videos figure{margin:0}
+#videos video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#1E2A0C;display:block;box-shadow:0 14px 40px rgba(30,42,12,.25)}
+#videos figcaption{margin-top:12px}
+#videos figcaption b{display:block;font-size:18px}
+#videos figcaption span{color:var(--soft);font-size:15px}
+#videos .head{text-align:center}#videos .lead{margin-inline:auto}
+@media(max-width:640px){#videos .vg{grid-template-columns:minmax(0,320px)}}
+</style>
+<section class="band" id="videos"><div class="in">
+  <div class="head"><h2>Mazbana.com en vidéo</h2><p class="lead">En une minute, découvrez pour qui nous travaillons et comment se passent la collecte et la livraison.</p></div>
+  <div class="vg">
+    <figure><video controls playsinline preload="metadata" poster="vid/pour-qui.jpg" src="vid/mazbana-pour-qui.mp4"></video><figcaption><b>Un service pour tout le monde</b><span>Familles, cafés et restaurants : le livreur récupère le linge, on lave, repasse, plie, et on ramène tout.</span></figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="vid/livraison.jpg" src="vid/mazbana-livraison.mp4"></video><figcaption><b>Collecte et livraison, comment ça marche</b><span>Tournées par quartier, commande sur WhatsApp, heure de livraison confirmée par message.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding-bottom:10px}
+.gal figure{flex:0 0 min(320px,78vw);scroll-snap-align:start;margin:0;background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.gal figcaption{padding:14px 16px}
+.gal figcaption b{display:block;font-size:17px}
+.gal figcaption span{color:var(--soft);font-size:15px}
+.galnav{display:flex;gap:8px;margin-left:auto}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+#atelier .top{display:flex;flex-wrap:wrap;align-items:end;gap:16px}
+</style>
+<section class="band" id="atelier"><div class="in">
+  <div class="top"><div><h2>Le parcours de votre linge, dans notre atelier</h2><p class="lead">Chaque pièce est comptée, étiquetée et suivie de la réception jusqu'à la livraison.</p></div>
+  <div class="galnav"><button id="gp" aria-label="Photo précédente">‹</button><button id="gn" aria-label="Photo suivante">›</button></div></div>
+  <div class="gal" id="gal" tabindex="0" aria-label="Photos de l'atelier"></div>
+</div></section>
+
+<style>
+#pack{background:var(--g);color:#fff;overflow:hidden}
+#pack .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,48px);align-items:center}
+#pack .tag{display:inline-block;background:var(--gold);color:#1E2A0C;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:6px 14px}
+#pack h2{margin-top:14px}
+#pack h2 em{font-style:normal;color:var(--gold)}
+#pack .lead{color:#E4EED2}
+#pack .ar{color:var(--gold);font-size:clamp(19px,2.2vw,24px);margin-top:10px}
+#pack .offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+#pack .of{background:rgba(255,255,255,.1);border-radius:20px;padding:18px 20px;position:relative}
+#pack .of.best{background:#fff;color:#1E2A0C}
+#pack .of.best::after{content:"Recommandé";position:absolute;top:-11px;right:14px;background:var(--lime);color:#14200A;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+#pack .of h3{font-size:17px}
+#pack .of .px{font-size:46px;font-weight:800;line-height:1;margin-top:8px}
+#pack .of .px small{font-size:17px;font-weight:600}
+#pack .of p{margin:8px 0 0;font-size:14px;opacity:.85}
+#pack .opt{margin-top:14px;font-size:15px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#pack .opt b{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px}
+#pack .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+#pack figure{margin:0;border-radius:24px;overflow:hidden;position:relative;aspect-ratio:4/5;background:#3A5A0B}
+#pack figure img{width:100%;height:100%;object-fit:cover}
+#pack figure .stk{position:absolute;left:16px;bottom:16px;background:var(--gold);color:#1E2A0C;border-radius:18px;padding:12px 16px;font-weight:800;line-height:1.1;font-size:22px;transform:rotate(-3deg)}
+#pack figure .stk small{display:block;font-size:13px;font-weight:600}
+@media(max-width:820px){#pack .in{grid-template-columns:1fr}#pack figure{aspect-ratio:4/3}}
+@media(max-width:460px){#pack .offers{grid-template-columns:1fr}}
+</style>
+<section class="band" id="pack"><div class="in">
+  <div>
+    <span class="tag">Nouveau · Pack au kilo</span>
+    <h2>Votre linge du quotidien, <em>8 kg lavés et séchés</em></h2>
+    <div class="ar">8 كيلو تصبين وتنشيف، بثمن مزيان</div>
+    <p class="lead">Draps, serviettes, t-shirts, linge des enfants : remplissez un sac, on s'occupe du reste.</p>
+    <div class="offers">
+      <div class="of"><h3>Pack non trié</h3><div class="px">70 <small>DH</small></div><p>8 kg lavés ensemble puis séchés.</p></div>
+      <div class="of best"><h3>Pack trié</h3><div class="px">90 <small>DH</small></div><p>8 kg séparés : blancs, couleurs et foncés.</p></div>
+    </div>
+    <div class="opt">Option repassage : <b>10 DH la pièce</b> <b>🚚 Collecte et livraison gratuites</b></div>
+    <div class="cta"><a class="btn wa" id="pack-wa" href="#" target="_blank" rel="noopener">Réserver mon pack sur WhatsApp</a></div>
+  </div>
+  <figure><img src="img/machine.jpg" alt="Machines de lavage de l'atelier Mazbana.com" loading="lazy"><div class="stk"><small>dès</small>70 DH les 8 kg</div></figure>
+</div></section>
+
+<style>
+.pros{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:start}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.pro{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.pro[aria-pressed=true]{border-color:var(--g);box-shadow:0 0 0 2px var(--g) inset}
+.pro b{display:block;font-size:17px}
+.pro span{font-size:14px;color:var(--soft)}
+.pdet{margin-top:14px;background:var(--pale);border-radius:18px;padding:18px}
+.pdet ul{margin:8px 0 14px;padding-left:20px}
+@media(max-width:820px){.pros{grid-template-columns:1fr}}
+</style>
+<section class="band" id="pros"><div class="in pros">
+  <div><h2>Une offre dédiée aux professionnels</h2>
+  <p class="lead">Traiteurs, restaurants, spas, salons de coiffure, cliniques : collecte régulière, linge compté à chaque passage et facture mensuelle. Tarif à la pièce, au kilo ou forfait.</p>
+  <p class="lead">Choisissez votre activité pour voir le linge que nous prenons en charge.</p></div>
+  <div><div class="pgrid" id="pgrid"></div><div class="pdet" id="pdet"></div></div>
+</div></section>
+
+<style>
+#infos{background:var(--pale)}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:24px;align-items:start}
+.card{background:var(--card);border-radius:20px;padding:22px}
+.hours{width:100%;border-collapse:collapse;margin-top:8px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td+td{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--g);font-weight:800}
+.open{display:inline-block;margin-top:12px;border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.plan{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;align-items:center}
+.plan img{border-radius:14px;border:2px solid var(--g)}
+.plan ol{margin:0;padding-left:20px}
+.plan li{margin-bottom:10px}
+details{border-top:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+details p{margin:0 0 12px;color:var(--soft)}
+@media(max-width:820px){.info{grid-template-columns:1fr}}
+@media(max-width:460px){.plan{grid-template-columns:1fr}}
+</style>
+<style>
+#app{background:var(--pale)}
+#app .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+#app .ar{color:var(--g);font-size:clamp(18px,2vw,22px);margin-top:10px}
+:root[data-theme=dark] #app .ar{color:var(--lime)}
+#app .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#app .pc{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px;position:relative}
+#app .pc.me{border-color:var(--g);box-shadow:0 10px 30px rgba(73,110,17,.18)}
+#app .pc.me::before{content:"Votre téléphone";position:absolute;top:-12px;left:18px;background:var(--g);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+#app .pc h3{font-size:20px;display:flex;align-items:center;gap:10px}
+#app .pc h3 small{font-size:13px;font-weight:500;color:var(--soft)}
+#app ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+#app li{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:center;font-size:15px}
+#app li .n{width:32px;height:32px;border-radius:50%;background:var(--g);color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+#app .ic{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:7px;background:var(--pale);vertical-align:middle;margin:0 2px}
+#app .ic svg{width:16px;height:16px;stroke:var(--g);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:root[data-theme=dark] #app .ic svg{stroke:var(--lime)}
+#app .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#app .btn.light{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+@media(max-width:900px){#app .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){#app .cards{grid-template-columns:1fr}}
+</style>
+<section class="band" id="app"><div class="in wrap">
+  <div>
+    <h2>Installez Mazbana sur votre téléphone</h2>
+    <div class="ar">حطّ مزبانة فالتيليفون ديالك</div>
+    <p class="lead">Une icône sur votre écran d'accueil, comme une application : vos prix, vos commandes et WhatsApp en un geste. Gratuit, sans téléchargement depuis un store.</p>
+    <div class="cta"><button class="btn wa" type="button" id="app-share">Partager le site</button><button class="btn light" type="button" id="app-copy">Copier le lien</button></div>
+    <p class="st" id="app-msg" style="margin-top:8px;font-size:14px;color:var(--soft)"></p>
+  </div>
+  <div class="cards">
+    <div class="pc" id="pc-ios"><h3>iPhone <small>avec Safari</small></h3><ol>
+      <li><span class="n">1</span><span>Ouvrez ce site dans <b>Safari</b>.</span></li>
+      <li><span class="n">2</span><span>Appuyez sur <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg></span> <b>Partager</b>, en bas de l'écran.</span></li>
+      <li><span class="n">3</span><span>Choisissez <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg></span> <b>Sur l'écran d'accueil</b>, puis <b>Ajouter</b>.</span></li>
+    </ol></div>
+    <div class="pc" id="pc-and"><h3>Android <small>avec Chrome</small></h3><ol>
+      <li><span class="n">1</span><span>Ouvrez ce site dans <b>Chrome</b>.</span></li>
+      <li><span class="n">2</span><span>Appuyez sur <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="12" cy="19" r="1.2"/></svg></span> <b>le menu</b>, en haut à droite.</span></li>
+      <li><span class="n">3</span><span>Choisissez <b>Ajouter à l'écran d'accueil</b>, puis <b>Ajouter</b>.</span></li>
+    </ol></div>
+  </div>
+</div></section>
+<section class="band" id="infos"><div class="in">
+  <h2>Nous trouver à Almaz, Casablanca</h2>
+  <div class="info">
+    <div class="card">
+      <h3>Horaires d'ouverture</h3>
+      <table class="hours" id="hours"></table>
+      <div class="open" id="open"></div>
+      <h3 style="margin-top:26px">Comment venir</h3>
+      <div class="plan" style="margin-top:12px"><img src="img/plan.jpg" alt="Plan d'accès depuis Carrefour Almaz jusqu'à Mazbana.com"><ol><li>Partez de <b>Carrefour, Almaz</b> et suivez la route vers le nord-ouest.</li><li>Longez la route en direction de la <b>Pharmacie Almaz</b>.</li><li><b>Mazbana.com</b> est juste à côté, devant le point vert.</li></ol></div>
+    </div>
+    <div class="card">
+      <h3>Questions fréquentes</h3>
+      <div style="margin-top:8px">
+      <details><summary>Quel est le délai pour récupérer mon linge ?</summary><p>Comptez en général 48 heures. Les pièces délicates, caftans brodés et robes de mariage demandent quelques jours de plus : nous vous indiquons la date au dépôt.</p></details>
+      <details><summary>Dans quels quartiers livrez-vous ?</summary><p>Dans tous les quartiers de Casablanca (tournées le lundi, mercredi et vendredi), à Bouskoura (lundi et jeudi) et à Dar Bouazza (mardi et samedi). Envoyez-nous votre adresse et votre localisation sur WhatsApp pour fixer le créneau.</p></details>
+      <details><summary>Le prix est-il le même à domicile ?</summary><p>Oui : un prix unique, que vous déposiez votre linge au magasin ou que nous venions le chercher chez vous. La collecte et la livraison sont gratuites.</p></details>
+      <details><summary>La livraison est-elle payante ?</summary><p>Non, elle est gratuite : nous venons chercher votre linge et nous le rapportons chez vous sans aucun frais, à Casablanca, Bouskoura et Dar Bouazza.</p></details>
+      <details><summary>Et si mon article n'est pas dans la liste ?</summary><p>Ajoutez-le en « pièce non identifiée » : son prix est calculé au magasin. Dès réception de votre linge, nous vous envoyons un ticket sur WhatsApp avec le prix définitif et l'estimation de livraison.</p></details>
+      <details><summary>Comment payer ?</summary><p>Au magasin ou à la livraison. Le magasin accepte la carte bancaire sans contact.</p></details>
+      <details><summary>Et si une tache ne part pas complètement ?</summary><p>Nous vous le signalons dès la réception. Les taches anciennes ou les tissus fragiles peuvent limiter le résultat ; nous choisissons toujours le traitement le plus sûr pour la pièce.</p></details>
+      </div>
+      <a class="btn wa" style="margin-top:18px" href="https://wa.me/212678730810" target="_blank" rel="noopener">Poser une question sur WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+footer{background:#1E2A0C;color:#D4DCC4;padding-block:36px}
+footer .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer img{height:54px;width:auto}
+footer p{margin:4px 0;font-size:15px}
+footer b{color:#fff}
+</style>
+<footer class="band"><div class="in">
+  <img src="img/logo-blanc.png" alt="Mazbana.com">
+  <div><p><b>Mazbana.com — Pressing &amp; Blanchisserie</b></p><p>Almaz, Casablanca · <b>Livraison gratuite</b> à Casablanca, Bouskoura et Dar Bouazza</p></div>
+  <div><p>WhatsApp : <b>+212 6 78 73 08 10</b></p><p>Lun–Ven 9h–18h30 · Samedi 9h–16h30</p></div>
+</div></footer>
+
+<style>
+#cmd{border:0;border-radius:22px;padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+#cmd::backdrop{background:rgba(16,23,10,.6)}
+#cmd .hd{background:var(--g);color:#fff;padding:20px 22px;display:flex;align-items:flex-start;gap:12px;position:sticky;top:0;z-index:1}
+#cmd .hd h2{font-size:24px}
+#cmd .hd p{margin:4px 0 0;font-size:14px;color:#E4EED2}
+#cmd .x{margin-left:auto;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:50%;width:40px;height:40px;font-size:22px;cursor:pointer;flex:none}
+#cmd form,#cmd .ok{padding:18px 22px 22px;display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+#cmd label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+#cmd .full{grid-column:1/-1}
+#cmd input,#cmd select,#cmd textarea{min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:16px Poppins,sans-serif;background:var(--bg);color:var(--ink);font-weight:400}
+#cmd textarea{min-height:70px;resize:vertical}
+#cmd input:focus,#cmd select:focus,#cmd textarea:focus{border-color:var(--lime);outline:none}
+#cmd .seg{display:flex;gap:8px}
+#cmd .seg label{flex:1;flex-direction:row;align-items:center;justify-content:center;gap:8px;min-height:46px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}
+#cmd .seg input{min-height:0;accent-color:var(--g)}
+#cmd .seg label:has(input:checked){border-color:var(--g);background:var(--pale)}
+#cmd .sel{background:var(--pale);border-radius:14px;padding:12px 14px;font-size:14px}
+#cmd .sel ul{list-style:none;margin:6px 0 0;padding:0;max-height:150px;overflow:auto}
+#cmd .sel li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px dashed var(--line)}
+#cmd .sel .st{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px;font-weight:700;font-size:17px}
+#cmd .sel a{color:var(--g);font-weight:600}
+:root[data-theme=dark] #cmd .sel a{color:var(--lime)}
+#cmd .pr-row{display:flex;gap:8px}#cmd .pr-row input{flex:1;text-transform:uppercase;letter-spacing:.06em}#cmd .pr-row .btn{width:auto;flex:none;min-height:46px}
+#cmd .pst{margin:4px 0 0;font-size:13.5px;min-height:1em}#cmd .pst.ok{color:var(--g);font-weight:600}#cmd .pst.no{color:#B3261E}
+:root[data-theme=dark] #cmd .pst.ok{color:var(--lime)}
+#cmd .sel .rm{display:flex;justify-content:space-between;color:var(--g);font-weight:600;margin-top:4px}
+#cmd .err{color:#B3261E;font-size:14px;min-height:1em;margin:0}
+#cmd .ok{grid-template-columns:1fr;text-align:center}
+#cmd .ok h3{font-size:22px}
+#cmd .ok pre{text-align:left;white-space:pre-wrap;background:var(--pale);border-radius:12px;padding:12px 14px;font:14px/1.5 Poppins,sans-serif;margin:0}
+#cmd .btn{width:100%}
+#cmd .btn.light{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+@media(max-width:520px){#cmd form{grid-template-columns:1fr}}
+</style>
+<dialog id="cmd" aria-labelledby="cmd-t">
+  <div class="hd"><div><h2 id="cmd-t">Passer commande</h2><p>Remplissez le formulaire, la commande s'envoie sur notre WhatsApp.</p></div><button class="x" type="button" id="cmd-x" aria-label="Fermer">×</button></div>
+  <form id="cmd-f" novalidate>
+    <div class="full sel" id="c-sel"></div>
+    <label>Nom<input id="c-nom" autocomplete="family-name" required></label>
+    <label>Prénom<input id="c-pre" autocomplete="given-name" required></label>
+    <label class="full">Téléphone<input id="c-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" required></label>
+    <div class="full"><span style="font-size:14px;font-weight:600">Service</span><div class="seg" style="margin-top:4px"><label><input type="radio" name="c-mode" value="dom" checked>Collecte à domicile · gratuite</label><label><input type="radio" name="c-mode" value="mag">Dépôt au magasin</label></div></div>
+    <label class="full" id="c-sec-l">Secteur<select id="c-sec"><option value="cas">Casablanca (tournées lundi, mercredi, vendredi)</option><option value="bou">Bouskoura (tournées lundi, jeudi)</option><option value="dar">Dar Bouazza (tournées mardi, samedi)</option></select></label>
+    <label class="full" id="c-adr-l">Adresse<textarea id="c-adr" autocomplete="street-address" placeholder="Rue, numéro, immeuble, étage, quartier"></textarea></label>
+    <label>Jour de passage<input id="c-date" type="date" required></label>
+    <label>Créneau<select id="c-cr" required><option value="">Choisir…</option><option>Matin (9h – 12h)</option><option>Après-midi (14h – 16h)</option><option>Fin de journée (16h – 18h30)</option></select></label>
+    <label class="full">Nombre de pièces<input id="c-nb" type="number" min="1" max="500" inputmode="numeric" placeholder="Ex. 8" required></label>
+    <div class="full"><label for="c-promo" style="display:block;font-size:14px;font-weight:600;margin-bottom:4px">Code promo client fidèle (facultatif)</label><div class="pr-row"><input id="c-promo" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="MZB-XXXX-XXXX"><button type="button" class="btn light" id="c-papp">Appliquer</button></div><p class="pst" id="c-pst" role="status"></p></div>
+    <p class="err full" id="c-err" role="alert"></p>
+    <button class="btn wa full" type="submit">Envoyer ma commande sur WhatsApp</button>
+  </form>
+  <div class="ok" id="cmd-ok" hidden>
+    <h3>Votre commande est prête</h3>
+    <p style="margin:0;color:var(--soft)">WhatsApp va s'ouvrir avec ce message. Il vous suffit d'appuyer sur « Envoyer ».</p>
+    <pre id="c-recap"></pre>
+    <a class="btn wa" id="c-wa" href="#" target="_blank" rel="noopener">Ouvrir WhatsApp</a>
+    <button class="btn light" type="button" id="c-back">Modifier</button>
+  </div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
