@@ -4,17 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Mazbana · Espace gérant</title>
-<link rel="icon" type="image/png" href="../img/icon-192.png">
-<link rel="apple-touch-icon" href="../img/icon-180.png">
-<meta name="theme-color" content="#496E11">
+<title>Mazbana Gérant</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Mazbana Gérant">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#3A5A0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--g:#496E11;--gd:#3A5A0B;--lime:#84B325;--pale:#EEF4E2;--bg:#F7F9F2;--card:#fff;--ink:#1E2A0C;--soft:#5A6248;--line:#DCE3CF;--gold:#F2D16B;--red:#B3261E}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Poppins,system-ui,sans-serif}
-header{background:var(--g);color:#fff;padding:14px max(4vw,16px);display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:5}
+header{padding-top:max(14px,env(safe-area-inset-top))!important;background:var(--gd);color:#fff;padding:14px max(4vw,16px);display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:5}
 header img{height:38px}
 header h1{font-size:18px;margin:0;font-weight:700}
 header .sp{margin-left:auto;display:flex;gap:8px}
@@ -62,22 +67,43 @@ details ol{padding-left:20px}
 .cell{display:flex;flex-direction:column}
 @media(max-width:760px){.row .lab{display:block}}
 [hidden]{display:none!important}
+.tabs{display:flex;gap:6px;background:var(--pale);border-radius:999px;padding:4px;margin:4px 0 16px}
+.tabs button{flex:1;min-height:40px;background:transparent;color:var(--ink);font-size:14px}
+.tabs button[aria-pressed=true]{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.inst{background:#FFF8DE;border:1px solid #EFD98A;border-radius:16px;padding:14px 16px;margin:0 auto 16px;max-width:520px;font-size:14px}
+.inst b{display:block;font-size:15px;margin-bottom:4px}
+.inst ol{margin:6px 0 0;padding-left:20px}
+.link{word-break:break-all;background:var(--pale);border-radius:12px;padding:10px 12px;font-size:13px;margin:10px 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px}.btns button{flex:1 1 160px}
+textarea{min-height:70px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;font:14px Poppins,sans-serif;resize:vertical}
+.foot{padding-bottom:max(12px,env(safe-area-inset-bottom))!important}
 </style>
 </head>
 <body>
-<header><img src="../img/logo-blanc.png" alt="Mazbana.com"><h1>Espace gérant</h1><div class="sp"><button class="b2" id="lock" hidden>Verrouiller</button></div></header>
+<header><img src="../img/logo-blanc.png" alt="Mazbana.com"><h1>Mazbana Gérant</h1><div class="sp"><button class="b2" id="inv" hidden>Inviter</button><button class="b2" id="lock" hidden>Verrouiller</button></div></header>
 <main>
+<div class="inst" id="inst" hidden><b>Installez l'application « Mazbana Gérant »</b>
+  <span id="inst-ios">Sur iPhone, dans <b style="display:inline">Safari</b> : touchez <b style="display:inline">Partager</b> (carré avec une flèche), puis <b style="display:inline">Sur l'écran d'accueil</b> et <b style="display:inline">Ajouter</b>. Ouvrez ensuite l'application depuis son icône pour l'activer.</span>
+  <span id="inst-and">Sur Android, dans <b style="display:inline">Chrome</b> : menu <b style="display:inline">⋮</b>, puis <b style="display:inline">Installer l'application</b> (ou « Ajouter à l'écran d'accueil »).</span>
+</div>
 
 <!-- Configuration (première fois sur cet appareil) -->
 <section class="card" id="v-setup" hidden>
   <h2>Activer cet appareil</h2>
-  <p>À faire une seule fois par téléphone ou ordinateur. Votre clé GitHub sera chiffrée avec votre code et gardée uniquement sur cet appareil.</p>
+  <p>À faire une seule fois sur ce téléphone. L'accès est chiffré avec votre code et reste uniquement sur cet appareil.</p>
+  <div class="tabs" role="group"><button type="button" id="t-inv" aria-pressed="true">J'ai une invitation</button><button type="button" id="t-key" aria-pressed="false">J'ai une clé GitHub</button></div>
+  <div id="m-inv">
+    <label>Lien d'invitation<textarea id="i-link" placeholder="Collez ici le lien reçu sur WhatsApp" spellcheck="false"></textarea></label>
+    <label>Code d'invitation (donné par le gérant)<input id="i-code" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>
+  </div>
+  <div id="m-key" hidden>
   <label>Clé GitHub<input id="s-tok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
-  <label>Choisissez votre code (4 à 8 chiffres)<input id="s-pin" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password"></label>
+  </div>
+  <label>Choisissez votre code personnel (4 à 8 chiffres)<input id="s-pin" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password"></label>
   <label>Confirmez le code<input id="s-pin2" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password"></label>
   <button class="b1 w" id="s-go">Activer</button>
   <div class="msg" id="s-msg" role="alert"></div>
-  <details><summary>Comment obtenir la clé GitHub ?</summary><ol>
+  <details id="d-key" hidden><summary>Comment obtenir la clé GitHub ?</summary><ol>
     <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
     <li>Nom : « Mazbana gérant ». Expiration : 1 an.</li>
     <li>Repository access : <b>Only select repositories</b> → <b>mazbana.github.io</b>.</li>
@@ -94,6 +120,21 @@ details ol{padding-left:20px}
   <button class="b1 w" id="l-go">Entrer</button>
   <div class="msg" id="l-msg" role="alert"></div>
   <details><summary>Code oublié ou nouvel appareil ?</summary><p class="small">Réinitialisez cet appareil, puis réactivez-le avec votre clé GitHub et un nouveau code.</p><button class="b2" id="l-reset">Réinitialiser cet appareil</button></details>
+</section>
+
+<!-- Invitation -->
+<section class="card" id="v-invite" hidden>
+  <h2>Inviter un appareil</h2>
+  <p>Pour activer « Mazbana Gérant » sur le téléphone de quelqu'un (votre père, par exemple) sans lui donner la clé GitHub.</p>
+  <label>Choisissez un code d'invitation (4 à 8 chiffres)<input id="v-code" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>
+  <button class="b1 w" id="v-go">Créer l'invitation</button>
+  <div class="msg" id="v-msg" role="alert"></div>
+  <div id="v-out" hidden>
+    <p class="small" style="margin:12px 0 0">Envoyez ce lien par WhatsApp, puis donnez le code <b>de vive voix ou par appel</b>, jamais dans le même message.</p>
+    <div class="link" id="v-link"></div>
+    <div class="btns"><button class="b1" id="v-wa">Envoyer par WhatsApp</button><button class="b2" id="v-copy">Copier le lien</button></div>
+  </div>
+  <p style="margin-top:16px"><button class="b2" id="v-back">Retour aux prix</button></p>
 </section>
 
 <!-- Éditeur -->
@@ -117,7 +158,10 @@ const API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/${FILE}`;
 const CATS=[['Hauts','Quotidien · Hauts'],['Bas','Quotidien · Bas'],['Costumes & vestes','Costumes & vestes'],['Robes','Robes & soirée'],['Manteaux','Manteaux & doudounes'],['Traditionnel','Tenues traditionnelles'],['Maison','Linge de maison'],['Accessoires','Accessoires & cuir']];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const show=v=>{['v-setup','v-lock','v-edit'].forEach(x=>$(x).hidden=x!==v);$('foot').hidden=v!=='v-edit';$('lock').hidden=v!=='v-edit'};
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+const show=v=>{['v-setup','v-lock','v-edit','v-invite'].forEach(x=>$(x).hidden=x!==v);$('foot').hidden=v!=='v-edit';$('lock').hidden=$('inv').hidden=v!=='v-edit';
+  $('inst').hidden=standalone||!(v==='v-setup'||v==='v-lock');$('inst-ios').hidden=!isIOS;$('inst-and').hidden=isIOS};
 const te=new TextEncoder(),td=new TextDecoder();
 const b64=u=>btoa(String.fromCharCode(...u)),ub64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function kdf(pin,salt){const k=await crypto.subtle.importKey('raw',te.encode(pin),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:250000},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
@@ -185,15 +229,32 @@ $('f-pub').onclick=async()=>{
 addEventListener('beforeunload',e=>{if(data&&dirty()){e.preventDefault();e.returnValue=''}});
 
 // --- Activation
-$('s-go').onclick=async()=>{const t=$('s-tok').value.trim(),p=$('s-pin').value.trim(),p2=$('s-pin2').value.trim(),m=$('s-msg');m.className='msg e';
+let mode='inv';
+const tab=m=>{mode=m;$('t-inv').setAttribute('aria-pressed',m==='inv');$('t-key').setAttribute('aria-pressed',m==='key');$('m-inv').hidden=m!=='inv';$('m-key').hidden=$('d-key').hidden=m!=='key';$('s-msg').textContent=''};
+$('t-inv').onclick=()=>tab('inv');$('t-key').onclick=()=>tab('key');
+const b64u=s=>btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),ub64u=s=>{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return atob(s)};
+const invFrom=t=>{t=String(t||'').trim();const i=t.indexOf('#a=');const raw=i>=0?t.slice(i+3).split(/\s/)[0]:t;try{const o=JSON.parse(ub64u(raw));return o&&o.ct?o:null}catch(e){return null}};
+$('s-go').onclick=async()=>{const p=$('s-pin').value.trim(),p2=$('s-pin2').value.trim(),m=$('s-msg');m.className='msg e';let t='';
+  if(mode==='inv'){const box=invFrom($('i-link').value);if(!box){m.textContent='Lien d\'invitation non reconnu : collez le lien complet reçu sur WhatsApp.';return}
+    const c=$('i-code').value.trim();if(!/^\d{4,8}$/.test(c)){m.textContent='Entrez le code d\'invitation (4 à 8 chiffres).';return}
+    try{t=await open_(box,c)}catch(e){m.textContent='Code d\'invitation incorrect.';return}}
+  else t=$('s-tok').value.trim();
   if(t.length<20){m.textContent='Collez votre clé GitHub complète.';return}
-  if(!/^\d{4,8}$/.test(p)){m.textContent='Le code doit contenir 4 à 8 chiffres.';return}
-  if(p!==p2){m.textContent='Les deux codes ne sont pas identiques.';return}
-  m.className='msg';m.textContent='Vérification de la clé…';TOKEN=t;
-  try{const r=await gh(API+'?ref=main');if(r.status===401){m.className='msg e';m.textContent='Clé refusée par GitHub. Vérifiez-la.';TOKEN=null;return}
-    if(!r.ok){m.className='msg e';m.textContent='La clé ne donne pas accès au fichier des prix (erreur '+r.status+'). Vérifiez le dépôt choisi.';TOKEN=null;return}
-    store.set(await seal(t,p));$('s-tok').value=$('s-pin').value=$('s-pin2').value='';await enter();
+  if(!/^\d{4,8}$/.test(p)){m.textContent='Votre code personnel doit contenir 4 à 8 chiffres.';return}
+  if(p!==p2){m.textContent='Les deux codes personnels ne sont pas identiques.';return}
+  m.className='msg';m.textContent='Vérification…';TOKEN=t;
+  try{const r=await gh(API+'?ref=main');if(r.status===401){m.className='msg e';m.textContent=mode==='inv'?'Cette invitation n\'est plus valable : demandez-en une nouvelle.':'Clé refusée par GitHub. Vérifiez-la.';TOKEN=null;return}
+    if(!r.ok){m.className='msg e';m.textContent='Accès refusé au fichier des prix (erreur '+r.status+').';TOKEN=null;return}
+    store.set(await seal(t,p));['s-tok','s-pin','s-pin2','i-code','i-link'].forEach(i=>$(i).value='');history.replaceState(null,'',location.pathname);await enter();
   }catch(e){m.className='msg e';m.textContent='Connexion impossible : '+e.message;TOKEN=null}};
+// --- Invitation
+$('inv').onclick=()=>{if(data&&dirty()){status('Publiez ou annulez vos modifications avant d\'inviter.','e');return}$('v-out').hidden=true;$('v-msg').textContent='';$('v-code').value='';show('v-invite');$('v-code').focus()};
+$('v-back').onclick=()=>show('v-edit');
+let invLink='';
+$('v-go').onclick=async()=>{const c=$('v-code').value.trim(),m=$('v-msg');m.className='msg e';if(!/^\d{4,8}$/.test(c)){m.textContent='Le code doit contenir 4 à 8 chiffres.';return}
+  invLink=location.origin+location.pathname+'#a='+b64u(JSON.stringify(await seal(TOKEN,c)));$('v-link').textContent=invLink;$('v-out').hidden=false;m.className='msg o';m.textContent='Invitation prête.'};
+$('v-copy').onclick=async()=>{try{await navigator.clipboard.writeText(invLink);$('v-copy').textContent='Copié !'}catch(e){$('v-copy').textContent='Sélectionnez le lien'}setTimeout(()=>$('v-copy').textContent='Copier le lien',2500)};
+$('v-wa').onclick=()=>{const t=`Voici l'accès à l'application Mazbana Gérant :\n${invLink}\n\n1. Ouvrez ce lien${isIOS?' dans Safari':''} et ajoutez-le à l'écran d'accueil (Partager › Sur l'écran d'accueil).\n2. Ouvrez l'application Mazbana Gérant, touchez « J'ai une invitation » et collez ce lien.\n3. Entrez le code que je vous donne par téléphone, puis choisissez votre code personnel.`;open('https://wa.me/?text='+encodeURIComponent(t),'_blank')};
 // --- Déverrouillage
 let fails=+sessionStorage.getItem('mzb-f')||0,waitUntil=0;
 $('l-go').onclick=async()=>{const m=$('l-msg'),p=$('l-pin').value.trim();m.className='msg e';
@@ -204,7 +265,7 @@ $('l-pin').addEventListener('keydown',e=>{if(e.key==='Enter')$('l-go').click()})
 $('l-reset').onclick=()=>{if(confirm('Effacer la clé enregistrée sur cet appareil ?')){store.del();show('v-setup')}};
 $('lock').onclick=()=>{if(data&&dirty()&&!confirm('Des modifications ne sont pas publiées. Verrouiller quand même ?'))return;TOKEN=null;data=null;show('v-lock');$('l-pin').focus()};
 async function enter(){show('v-edit');try{await load()}catch(e){if(e.message==='cle'){$('e-st').textContent='Clé GitHub refusée ou expirée. Réinitialisez l\'appareil avec une nouvelle clé.'}else $('e-st').textContent='Impossible de charger les prix ('+e.message+').'}}
-show(store.get()?'v-lock':'v-setup');
+if(location.hash.startsWith('#a=')){$('i-link').value=location.href;show('v-setup');tab('inv')}else show(store.get()?'v-lock':'v-setup');
 </script>
 </body>
 </html>
